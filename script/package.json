@@ -1,0 +1,20 @@
+{
+  "name": "supply-chain-pipeline",
+  "version": "1.0.0",
+  "main": "pipeline.js",
+  "type": "module",
+  "scripts": {
+    "pipeline": "node pipeline.js",
+    "test": "node test-frontend-data.js",
+    "start": "node pipeline.js"
+  },
+  "keywords": ["supply-chain", "bigquery", "ai", "risk-detection"],
+  "author": "",
+  "license": "ISC",
+  "description": "Supply Chain Intelligence Pipeline",
+  "dependencies": {
+    "@google-cloud/bigquery": "^8.1.1",
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.2"
+  }
+}
